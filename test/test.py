@@ -1,5 +1,10 @@
+import cocotb
+from cocotb.clock import Clock
+from cocotb.triggers import ClockCycles, FallingEdge
 SEG = {"I": 0b0110000, "t": 0b1111000, "A": 0b1110111,
        "U": 0b0111110, "P": 0b1110011}
+MORSE = ("101000" "111000" "101110000000"
+         "1010111000" "10111011101000" "101110000000")
 
 
 def letra(idx):
