@@ -38,7 +38,7 @@ async def test_morse_y_display(dut):
     await FallingEdge(dut.clk)
 
     dut._log.info("Revisando el mensaje completo, dos vueltas")
-       for vuelta in range(2):
+    for vuelta in range(2):
         for idx in range(60):
             valor = int(dut.uo_out.value)
             morse = (valor >> 7) & 1
